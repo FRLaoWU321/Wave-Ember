@@ -1,0 +1,8 @@
+{
+  "external-fixtures-0.82/voice2/recording-original.wav": "7c1df67003d16c8bd83771b39f218313a5ddbb343506f2afcf2eb6ee0265a457",
+  "external-fixtures-0.84/voice/recording-original.wav": "559af022d4ebb72b27a8729b8ec1655dd0623a2bb8590ae5ce260103088896db",
+  "external-fixtures-0.84/drums/recording-original.wav": "45f8eda58ecd49e3498df6964b5664d8ebd59d539afd8b446ad6eb4f0d7a9140",
+  "materials-0.84/pad/recording-original.wav": "c1b75a5cbc5e5677634bc901af41a33c9052e7e6e3a8e90362350a1d4afa2a05",
+  "materials-0.84/pluck/recording-original.wav": "0ba8049c54f538ce156fa12ca2659bee399c253e7132a6ecf1f6f7deb955d2ae",
+  "materials-0.84/bass/recording-original.wav": "8da2acf8282da24f5f9449b7f4efb635e7f61169ff2aa5977ac77a4bf4ed24e6"
+}

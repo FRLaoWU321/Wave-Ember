@@ -1,0 +1,32 @@
+# Local builds, dependencies and release packages
+/build*/
+/cmake-build-*/
+/external/JUCE/
+/logs/
+/demos/
+/docs/qa/
+/ui-*.png
+*.zip
+*.vst3
+*.obj
+*.pdb
+*.ilk
+
+# Regression recordings are supplied locally.
+/Tests/fixtures/**
+!/Tests/fixtures/README.md
+!/Tests/fixtures/manifest.json
+*.wav
+*.flac
+*.mp3
+
+# Editor, Python and local credentials
+/.vs/
+/.vscode/
+/CMakeUserPresets.json
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
